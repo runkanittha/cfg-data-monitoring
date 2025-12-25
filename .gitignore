@@ -1,0 +1,13 @@
+# Local Python environment and cache
+__pycache__/
+.venv/
+venv/
+
+# Mac system files
+.DS_Store
+
+# Local environment files
+.env
+
+#keys
+bigquery-sa.json
